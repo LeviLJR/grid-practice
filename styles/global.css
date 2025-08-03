@@ -19,6 +19,7 @@
   --text-span: 600 0.875rem/145% var(--font-family);
   --text: 400 1rem/140% var(--font-family);
   --text-sm: 400 0.875rem/160% var(--font-family);
+  --text-xsm: 500 0.625rem/120% var(--font-family);
 }
 
 body{
@@ -40,13 +41,8 @@ h1, h2, h3{
   font: inherit;
 }
 
-/* Utility-first */
-.grid{
-  display: grid;
-}
-
-.grid-flow-col{
-  grid-auto-flow: column;
+img{
+  max-width: 100%;
 }
 
 .container{
